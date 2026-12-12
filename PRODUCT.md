@@ -33,13 +33,15 @@ A visitor on the public site sees "Get started" until their browser holds a prod
 - Versioned data schema with migrations; soft deletion; backup and restore.
 - No external database or authentication in V1; free-first infrastructure.
 - No hardcoded demonstration data in production.
-- Phased delivery: Phase 0 is foundation only (no roadmap features yet).
+- Shipped through Phase 5: planning workspace (objectives, initiatives, features), roadmaps in three views (now/next/later, timeline, board) with drag and drop, undo and dependencies, prioritisation matrix, templates, export (PNG, PDF/print, CSV, JSON), import/restore, appearance settings and data management.
+- Static site with a strict CSP; no secrets, no server. Analytics are off unless explicitly configured, and never receive product or roadmap content.
 
 ## Brand Commitments
 
-- Name: Ordo. Logo is a text wordmark "Ordo" for now (placeholder until a mark exists).
+- Name: Ordo.
 - Tagline: "Plan better. Build smarter".
-- Visual tokens follow the Doxa DESIGN.md (github.com/prabhu-cg/Doxa) as specified by the user.
+- Visual tokens follow the Doxa system (github.com/prabhu-cg/Doxa) as specified by the user; the shipped system is recorded in `DESIGN.md` and `docs/DESIGN_SYSTEM.md`.
+- Logo: the supplied ring-and-amber-swoosh mark (`public/ordo-logo.svg`) alongside the wordmark.
 
 ## Evidence on Hand
 
